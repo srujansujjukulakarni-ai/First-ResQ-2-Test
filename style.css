@@ -1,0 +1,1020 @@
+/* =====================================================
+   FIRST RESQ
+   MAIN MVP STYLESHEET
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f7f7f8;
+    color: #171717;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   HEADER
+   ===================================================== */
+
+.header {
+    width: 100%;
+    min-height: 78px;
+    padding: 18px 6%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    background: #ffffff;
+    border-bottom: 1px solid #eeeeee;
+
+    position: relative;
+    z-index: 10;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 0.5px;
+}
+
+.logo:first-letter {
+    font-size: 25px;
+}
+
+.tagline {
+    color: #e53935;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   HERO
+   ===================================================== */
+
+.hero {
+    padding: 100px 20px 80px;
+    text-align: center;
+
+    background:
+        radial-gradient(
+            circle at top,
+            #ffffff 0%,
+            #f7f7f8 65%,
+            #f1f1f3 100%
+        );
+}
+
+.hero-content {
+    max-width: 900px;
+    margin: auto;
+}
+
+.status {
+    display: inline-block;
+
+    margin-bottom: 20px;
+
+    color: #e53935;
+    font-weight: 700;
+    font-size: 16px;
+}
+
+.hero h1 {
+    font-size: clamp(48px, 7vw, 90px);
+    line-height: 1.02;
+    letter-spacing: -3px;
+    margin-bottom: 28px;
+}
+
+.hero h1 span {
+    color: #e53935;
+}
+
+.hero p {
+    max-width: 760px;
+    margin: 0 auto 32px;
+
+    color: #555;
+    font-size: 19px;
+}
+
+
+/* =====================================================
+   MAIN BUTTONS
+   ===================================================== */
+
+.emergency-btn,
+.location-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 58px;
+    padding: 0 28px;
+    margin: 6px;
+
+    border-radius: 14px;
+
+    font-size: 17px;
+    font-weight: 700;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition:
+        transform 0.2s ease,
+        box-shadow 0.2s ease,
+        background 0.2s ease;
+}
+
+.emergency-btn {
+    color: white;
+    background: #e53935;
+
+    box-shadow:
+        0 10px 25px rgba(229, 57, 53, 0.25);
+}
+
+.location-btn {
+    color: white;
+    background: #171717;
+    border: none;
+}
+
+.emergency-btn:hover,
+.location-btn:hover {
+    transform: translateY(-2px);
+}
+
+.emergency-btn:hover {
+    box-shadow:
+        0 14px 30px rgba(229, 57, 53, 0.32);
+}
+
+.location-btn:hover {
+    background: #2a2a2a;
+}
+
+.location-btn:disabled {
+    opacity: 0.7;
+    cursor: wait;
+}
+
+.location-status {
+    min-height: 28px;
+    margin-top: 12px;
+
+    color: #e53935;
+    font-weight: 600;
+}
+
+
+/* =====================================================
+   SERVICES
+   ===================================================== */
+
+.services {
+    padding: 90px 6%;
+
+    background: #ffffff;
+
+    text-align: center;
+}
+
+.services h2,
+.waitlist h2 {
+    font-size: clamp(30px, 5vw, 48px);
+    margin-bottom: 10px;
+}
+
+.section-description {
+    color: #666;
+    margin-bottom: 45px;
+    font-size: 17px;
+}
+
+.cards {
+    max-width: 1100px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 24px;
+}
+
+.card {
+    padding: 34px 26px;
+
+    background: #fafafa;
+
+    border: 1px solid #eeeeee;
+    border-radius: 20px;
+
+    transition:
+        transform 0.25s ease,
+        box-shadow 0.25s ease;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.08);
+}
+
+.card-icon {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.card h3 {
+    font-size: 24px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    color: #666;
+    margin-bottom: 22px;
+}
+
+
+/* =====================================================
+   SERVICE BUTTON
+   ===================================================== */
+
+.service-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    min-height: 45px;
+    padding: 0 18px;
+
+    border: none;
+    border-radius: 10px;
+
+    background: #171717;
+    color: white;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    text-decoration: none;
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.service-btn:hover {
+    background: #e53935;
+}
+
+
+/* =====================================================
+   LOCATION RESULT
+   ===================================================== */
+
+.location-result {
+    max-width: 1150px;
+    margin: 70px auto;
+
+    padding: 60px 35px;
+
+    border-radius: 28px;
+
+    background:
+        linear-gradient(
+            145deg,
+            #171717,
+            #0f0f0f
+        );
+
+    color: white;
+
+    box-shadow:
+        0 25px 70px rgba(0, 0, 0, 0.18);
+
+    text-align: center;
+}
+
+.location-result h2 {
+    font-size: clamp(32px, 5vw, 48px);
+    margin-bottom: 10px;
+}
+
+#coordinates {
+    color: #cfcfcf;
+    margin-bottom: 40px;
+    font-size: 17px;
+}
+
+
+/* =====================================================
+   EMERGENCY RESULT CARDS
+   ===================================================== */
+
+.emergency-results {
+    display: grid;
+    gap: 22px;
+
+    max-width: 1000px;
+    margin: auto;
+}
+
+.emergency-card {
+    display: flex;
+    align-items: center;
+
+    gap: 30px;
+
+    padding: 30px;
+
+    text-align: left;
+
+    background: #1d1d1d;
+
+    border: 1px solid #333;
+    border-left: 5px solid #e53935;
+
+    border-radius: 20px;
+
+    transition:
+        transform 0.2s ease,
+        border-color 0.2s ease,
+        box-shadow 0.2s ease;
+}
+
+.emergency-card:hover {
+    transform: translateY(-3px);
+
+    border-color: #e53935;
+
+    box-shadow:
+        0 15px 35px rgba(0, 0, 0, 0.25);
+}
+
+.emergency-card:nth-child(2) {
+    border-left-color: #ff2f81;
+}
+
+.emergency-card:nth-child(3) {
+    border-left-color: #287cff;
+}
+
+.emergency-icon {
+    min-width: 100px;
+    height: 100px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 18px;
+
+    background: #292929;
+
+    font-size: 52px;
+}
+
+.emergency-card-content {
+    flex: 1;
+}
+
+.emergency-card h3 {
+    font-size: 27px;
+    margin-bottom: 6px;
+}
+
+.emergency-card p {
+    color: #c8c8c8;
+    margin-bottom: 20px;
+
+    font-size: 16px;
+}
+
+
+/* =====================================================
+   RESULT BUTTONS
+   ===================================================== */
+
+.emergency-card-buttons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+}
+
+.primary-action,
+.secondary-action {
+    min-height: 48px;
+
+    padding: 0 20px;
+
+    border-radius: 10px;
+
+    font-size: 15px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    text-decoration: none;
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    transition: 0.2s ease;
+}
+
+.primary-action {
+    border: none;
+
+    background: #e53935;
+    color: white;
+}
+
+.primary-action:hover {
+    background: #ff4b47;
+
+    transform: translateY(-2px);
+}
+
+.secondary-action {
+    border: 1px solid #e53935;
+
+    background: transparent;
+    color: white;
+}
+
+.secondary-action:hover {
+    background: #e53935;
+}
+
+.emergency-card:nth-child(2) .primary-action {
+    background: #e91e63;
+}
+
+.emergency-card:nth-child(2) .secondary-action {
+    border-color: #e91e63;
+}
+
+.emergency-card:nth-child(3) .primary-action {
+    background: #287cff;
+}
+
+.full-action {
+    width: 100%;
+}
+
+
+/* =====================================================
+   EMERGENCY NOTICE
+   ===================================================== */
+
+.emergency-notice {
+    max-width: 1000px;
+    margin: 35px auto 0;
+
+    padding: 25px;
+
+    background: #242424;
+
+    border: 1px solid #444;
+    border-left: 5px solid #ffbf00;
+
+    border-radius: 16px;
+
+    text-align: center;
+}
+
+.emergency-notice strong {
+    display: block;
+
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.emergency-notice p {
+    color: #c9c9c9;
+    margin-bottom: 18px;
+}
+
+.emergency-call-small {
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    min-height: 48px;
+    padding: 0 25px;
+
+    border-radius: 10px;
+
+    background: #e53935;
+    color: white;
+
+    font-weight: 800;
+    text-decoration: none;
+
+    transition: 0.2s ease;
+}
+
+.emergency-call-small:hover {
+    transform: scale(1.03);
+    background: #ff4b47;
+}
+
+
+/* =====================================================
+   WAITLIST
+   ===================================================== */
+
+.waitlist {
+    padding: 90px 20px;
+
+    text-align: center;
+
+    background: #f7f7f8;
+}
+
+.waitlist p {
+    max-width: 600px;
+    margin: 0 auto 25px;
+
+    color: #666;
+}
+
+.join-btn {
+    min-height: 52px;
+
+    padding: 0 25px;
+
+    border: none;
+    border-radius: 12px;
+
+    background: #171717;
+    color: white;
+
+    font-size: 16px;
+    font-weight: 700;
+
+    cursor: pointer;
+
+    transition: 0.2s ease;
+}
+
+.join-btn:hover {
+    background: #e53935;
+    transform: translateY(-2px);
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+footer {
+    padding: 45px 20px;
+
+    background: #111111;
+    color: white;
+
+    text-align: center;
+}
+
+footer strong {
+    font-size: 20px;
+}
+
+footer p {
+    margin-top: 10px;
+    color: #aaa;
+}
+
+.disclaimer {
+    max-width: 700px;
+    margin: 15px auto 0;
+
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 800px) {
+
+    .header {
+        padding: 16px 20px;
+
+        flex-direction: column;
+        gap: 7px;
+
+        text-align: center;
+    }
+
+    .tagline {
+        font-size: 14px;
+    }
+
+
+    .hero {
+        padding: 70px 20px 60px;
+    }
+
+    .hero h1 {
+        letter-spacing: -2px;
+    }
+
+    .hero p {
+        font-size: 16px;
+    }
+
+
+    .emergency-btn,
+    .location-btn {
+        width: 100%;
+        max-width: 360px;
+        margin: 6px auto;
+    }
+
+
+    .services {
+        padding: 65px 20px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+    }
+
+
+    .location-result {
+        margin: 45px 12px;
+
+        padding: 40px 16px;
+
+        border-radius: 22px;
+    }
+
+
+    .location-result h2 {
+        font-size: 31px;
+    }
+
+    #coordinates {
+        font-size: 15px;
+    }
+
+
+    .emergency-card {
+        flex-direction: column;
+
+        padding: 25px 18px;
+
+        text-align: center;
+    }
+
+
+    .emergency-icon {
+        min-width: 80px;
+        width: 80px;
+        height: 80px;
+
+        font-size: 40px;
+    }
+
+
+    .emergency-card-content {
+        width: 100%;
+    }
+
+
+    .emergency-card h3 {
+        font-size: 23px;
+    }
+
+
+    .emergency-card p {
+        font-size: 15px;
+    }
+
+
+    .emergency-card-buttons {
+        flex-direction: column;
+
+        width: 100%;
+    }
+
+
+    .primary-action,
+    .secondary-action {
+        width: 100%;
+    }
+
+
+    .emergency-notice {
+        padding: 22px 16px;
+    }
+
+}
+
+
+/* =====================================================
+   SMALL PHONES
+   ===================================================== */
+
+@media (max-width: 420px) {
+
+    .logo {
+        font-size: 19px;
+    }
+
+    .hero h1 {
+        font-size: 43px;
+    }
+
+    .location-result {
+        padding: 32px 12px;
+    }
+
+    .emergency-card {
+        padding: 22px 14px;
+    }
+
+}
+/* =========================================
+   FIRST RESQ V2 - EMERGENCY RESULTS OVERRIDE
+   ========================================= */
+
+#locationResult .emergency-results {
+    display: flex !important;
+    flex-direction: column !important;
+    gap: 20px !important;
+    width: 100% !important;
+    max-width: 1000px !important;
+    margin: 30px auto !important;
+}
+
+#locationResult .emergency-card {
+    display: flex !important;
+    align-items: center !important;
+    gap: 25px !important;
+
+    width: 100% !important;
+    padding: 28px !important;
+
+    background: #1c1c1c !important;
+    color: white !important;
+
+    border: 1px solid #383838 !important;
+    border-left: 5px solid #ef3333 !important;
+    border-radius: 18px !important;
+
+    text-align: left !important;
+}
+
+#locationResult .emergency-card:nth-child(2) {
+    border-left-color: #ec1972 !important;
+}
+
+#locationResult .emergency-card:nth-child(3) {
+    border-left-color: #287cff !important;
+}
+
+#locationResult .emergency-icon {
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    width: 90px !important;
+    min-width: 90px !important;
+    height: 90px !important;
+
+    background: #292929 !important;
+    border-radius: 18px !important;
+
+    font-size: 48px !important;
+}
+
+#locationResult .emergency-card-content {
+    flex: 1 !important;
+}
+
+#locationResult .emergency-card h3 {
+    margin: 0 0 8px !important;
+
+    color: white !important;
+    font-size: 26px !important;
+}
+
+#locationResult .emergency-card p {
+    margin: 0 0 18px !important;
+
+    color: #cccccc !important;
+    font-size: 16px !important;
+}
+
+#locationResult .emergency-card-buttons {
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 12px !important;
+}
+
+#locationResult .primary-action,
+#locationResult .secondary-action {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-height: 48px !important;
+    padding: 0 20px !important;
+
+    border-radius: 10px !important;
+
+    font-size: 15px !important;
+    font-weight: 700 !important;
+
+    cursor: pointer !important;
+    text-decoration: none !important;
+
+    font-family: Arial, Helvetica, sans-serif !important;
+}
+
+#locationResult .primary-action {
+    background: #ef3333 !important;
+    color: white !important;
+
+    border: none !important;
+}
+
+#locationResult .secondary-action {
+    background: transparent !important;
+    color: white !important;
+
+    border: 1px solid #ef3333 !important;
+}
+
+#locationResult .emergency-card:nth-child(2) .primary-action {
+    background: #ec1972 !important;
+}
+
+#locationResult .emergency-card:nth-child(2) .secondary-action {
+    border-color: #ec1972 !important;
+}
+
+#locationResult .emergency-card:nth-child(3) .primary-action {
+    background: #287cff !important;
+}
+
+#locationResult .full-action {
+    width: 100% !important;
+}
+
+#locationResult .emergency-notice {
+    max-width: 1000px !important;
+    margin: 30px auto 0 !important;
+
+    padding: 25px !important;
+
+    background: #242424 !important;
+    color: white !important;
+
+    border: 1px solid #444 !important;
+    border-left: 5px solid #ffbf00 !important;
+    border-radius: 16px !important;
+}
+
+#locationResult .emergency-notice p {
+    color: #cccccc !important;
+}
+
+#locationResult .emergency-call-small {
+    display: inline-flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    min-height: 48px !important;
+    padding: 0 25px !important;
+
+    background: #ef3333 !important;
+    color: white !important;
+
+    border-radius: 10px !important;
+
+    text-decoration: none !important;
+    font-weight: 700 !important;
+}
+
+
+/* MOBILE */
+
+@media (max-width: 700px) {
+
+    #locationResult {
+        margin: 30px 12px !important;
+        padding: 35px 15px !important;
+    }
+
+    #locationResult .emergency-card {
+        flex-direction: column !important;
+        text-align: center !important;
+        padding: 24px 16px !important;
+    }
+
+    #locationResult .emergency-card-content {
+        width: 100% !important;
+    }
+
+    #locationResult .emergency-card-buttons {
+        flex-direction: column !important;
+        width: 100% !important;
+    }
+
+    #locationResult .primary-action,
+    #locationResult .secondary-action {
+        width: 100% !important;
+    }
+
+}
+
+
+/* ========================================
+   FIRST RESQ V2 — ONE-TAP SOS EXPERIENCE
+   ======================================== */
+.sos-btn {
+    width: min(100%, 430px);
+    min-height: 78px;
+    margin: 18px auto 8px;
+    padding: 14px 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    border: 2px solid #ffb4ae;
+    border-radius: 16px;
+    background: linear-gradient(135deg, #c62828, #8f1010);
+    color: #fff;
+    box-shadow: 0 8px 24px rgba(160, 20, 20, .28);
+    cursor: pointer;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.sos-btn:disabled { opacity: .82; cursor: wait; }
+.sos-btn-label { font-size: 20px; font-weight: 800; letter-spacing: .4px; }
+.sos-btn-subtitle { font-size: 12px; font-weight: 500; }
+.sos-help-text { max-width: 430px; margin: 0 auto 12px; font-size: 12px; line-height: 1.5; color: #666; text-align: center; }
+.sos-panel {
+    width: min(100%, 620px);
+    margin: 14px auto 18px;
+    padding: 18px;
+    border: 1px solid #e6b7b7;
+    border-radius: 16px;
+    background: #fff8f7;
+    color: #292323;
+    box-shadow: 0 8px 24px rgba(0,0,0,.08);
+}
+.sos-panel[hidden] { display: none !important; }
+.sos-panel-heading { margin-bottom: 12px; font-size: 17px; font-weight: 800; color: #8f1010; text-align: center; }
+.sos-call-112 {
+    display: flex;
+    min-height: 56px;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px;
+    border-radius: 12px;
+    background: #b42318;
+    color: #fff;
+    font-size: 18px;
+    font-weight: 800;
+    text-decoration: none;
+    text-align: center;
+}
+.sos-secondary-call { margin: 10px 0; text-align: center; font-size: 14px; }
+.sos-secondary-call a, .emergency-support-note a { color: #a51e18; font-weight: 800; text-decoration: underline; }
+.sos-location-status { margin: 12px 0; padding: 10px; border-radius: 8px; background: #fff; font-size: 13px; line-height: 1.5; text-align: center; }
+.sos-find-again { display: block; width: 100%; min-height: 44px; border: 1px solid #a51e18; border-radius: 9px; background: #fff; color: #8f1010; font-weight: 700; }
+.emergency-support-note { margin-top: 9px; font-size: 13px; }
+.sos-btn:focus-visible, .sos-find-again:focus-visible, .sos-call-112:focus-visible {
+    outline: 3px solid #2563eb;
+    outline-offset: 3px;
+}
+@media (max-width: 480px) {
+    .sos-btn { width: 100%; }
+    .sos-panel { padding: 14px; }
+    .sos-btn-label { font-size: 18px; }
+}
